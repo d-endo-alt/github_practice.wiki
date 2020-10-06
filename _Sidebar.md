@@ -1,0 +1,1 @@
+[サイドバーにも追加](https://google.com/)
